@@ -1,0 +1,123 @@
+{
+  "animals": [
+    {
+      "id": "1",
+      "name": "ლაბრადორი",
+      "priceUSD": 300,
+      "priceGEL": 810,
+      "description": "მეგობრული და ჭკვიანი ძაღლი",
+      "isPopular": true,
+      "stock": 1
+    },
+    {
+      "id": "2",
+      "name": "სიამის კატა",
+      "priceUSD": 150,
+      "priceGEL": 405,
+      "description": "ყვარს თამაში და ყურადღება",
+      "isPopular": true,
+      "stock": 0
+    },
+    {
+      "name": "ლაბი",
+      "description": "ლაბი",
+      "priceGEL": 333,
+      "priceUSD": 0,
+      "stock": 0,
+      "isPopular": false,
+      "id": "ThRMyhW"
+    },
+    {
+      "name": "ძროაც",
+      "description": "მეწველი",
+      "priceGEL": 9000,
+      "priceUSD": -1,
+      "stock": 33,
+      "isPopular": false,
+      "id": "NY_7Dtx"
+    },
+    {
+      "name": "სპილო ",
+      "description": "დიდ ",
+      "priceGEL": 399,
+      "priceUSD": 122,
+      "stock": 1,
+      "isPopular": false,
+      "id": "O4KuU6D"
+    },
+    {
+      "name": "ლიკა",
+      "description": "ცვიერი",
+      "priceGEL": 300,
+      "priceUSD": 133,
+      "stock": 0,
+      "isPopular": false,
+      "id": "NQtBcql"
+    },
+    {
+      "name": "ნეწ",
+      "description": "არა",
+      "priceGEL": 21,
+      "priceUSD": 4,
+      "stock": 3333,
+      "isPopular": false,
+      "id": "GxqS-7j"
+    },
+    {
+      "name": "ააა",
+      "description": "აა",
+      "priceGEL": 23,
+      "priceUSD": 11,
+      "stock": -1,
+      "isPopular": false,
+      "id": "Gt5o6Zs"
+    },
+    {
+      "name": "მაკაკა",
+      "description": "სწრაფი",
+      "priceGEL": 123,
+      "priceUSD": 334,
+      "stock": 3,
+      "isPopular": false,
+      "id": "j9ir68W"
+    },
+    {
+      "name": "ბექა",
+      "description": "ასდსა",
+      "priceGEL": 233,
+      "priceUSD": 123,
+      "stock": 123,
+      "isPopular": false,
+      "id": "4E_m-VW"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "title": "ძაღლები",
+      "description": "ყველა ჯიშის ძაღლი"
+    },
+    {
+      "id": "2",
+      "title": "კატები",
+      "description": "ყველა ჯიშის კატა"
+    },
+    {
+      "name": "მღრღნელები",
+      "title": "მღრღნელები",
+      "id": "N1lS69-"
+    },
+    {
+      "name": "თაგვები",
+      "title": "თაგვები",
+      "id": "14szlQJ"
+    }
+  ],
+  "animals_with_categories": [
+    {
+      "id": "1",
+      "animal_id": "1",
+      "category_id": "1"
+    }
+  ]
+}
